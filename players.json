@@ -112,5 +112,11 @@
         "tier": "lt4",
         "pokale": 0,
         "geld": 0
+    },
+    "sosocatgirl": {
+        "name": "SosoCatgirl",
+        "tier": "lt3",
+        "pokale": 0,
+        "geld": 0
     }
 }
