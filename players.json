@@ -124,5 +124,11 @@
         "tier": "HT5",
         "pokale": 0,
         "geld": 0
+    },
+    "tigerlennerd": {
+        "name": "TigerLennerd",
+        "tier": "lt5",
+        "pokale": 0,
+        "geld": 0
     }
 }
