@@ -118,5 +118,11 @@
         "tier": "lt3",
         "pokale": 0,
         "geld": 0
+    },
+    "ilovesnuss": {
+        "name": "Ilovesnuss",
+        "tier": "HT5",
+        "pokale": 0,
+        "geld": 0
     }
 }
