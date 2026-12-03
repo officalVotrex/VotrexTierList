@@ -130,5 +130,11 @@
         "tier": "lt5",
         "pokale": 0,
         "geld": 0
+    },
+    "cijp": {
+        "name": "cijp",
+        "tier": "lt3",
+        "pokale": 0,
+        "geld": 0
     }
 }
