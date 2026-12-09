@@ -1494,8 +1494,8 @@
     let statsViewer = null;
 
     const tierOrder = [
-        "HT1", "lt1", "HT2", "lt2", "HT3",
-        "lt3", "HT4", "lt4", "HT5", "lt5"
+        "HT1", "LT1", "HT2", "LT2", "HT3",
+        "LT3", "HT4", "LT4", "HT5", "LT5"
     ];
 
     function formatMoney(value) {
@@ -1533,13 +1533,17 @@
 
             const data = await response.json();
 
-            players = Object.values(data).map(player => ({
-                name: player.name,
-                tier: player.tier,
-                tierClass: tierClass(player.tier),
-                trophies: Number(player.pokale) || 0,
-                money: Number(player.geld) || 0
-            }));
+            players = Object.values(data).map(player => {
+                const normalizedTier = String(player.tier || "").trim().toUpperCase();
+
+                return {
+                    name: player.name,
+                    tier: normalizedTier,
+                    tierClass: tierClass(normalizedTier),
+                    trophies: Number(player.pokale) || 0,
+                    money: Number(player.geld) || 0
+                };
+            });
 
             players = sortPlayers(players);
             renderTopThree();
