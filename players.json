@@ -37,25 +37,19 @@
     },
     "9900fps": {
         "name": "9900fps",
-        "tier": "lt5",
+        "tier": "LT5",
         "pokale": 0,
         "geld": 0
     },
     "yodukuz": {
         "name": "Yodukuz",
-        "tier": "lt4",
+        "tier": "LT4",
         "pokale": 0,
         "geld": 0
     },
     "givemethatbounty": {
         "name": "givemethatbounty",
         "tier": "HT3",
-        "pokale": 0,
-        "geld": 0
-    },
-    "node bot.js": {
-        "name": "node bot.js",
-        "tier": "lt4",
         "pokale": 0,
         "geld": 0
     },
@@ -67,7 +61,7 @@
     },
     "fixihartmann6967": {
         "name": "FixiHartmann6967",
-        "tier": "lt5",
+        "tier": "LT5",
         "pokale": 0,
         "geld": 0
     },
@@ -85,7 +79,7 @@
     },
     "bbderw": {
         "name": "bbderw",
-        "tier": "HT5",
+        "tier": "LT4",
         "pokale": 0,
         "geld": 0
     },
@@ -103,13 +97,13 @@
     },
     "gameair92310647": {
         "name": "GameAir92310647",
-        "tier": "lt3",
+        "tier": "LT3",
         "pokale": 0,
         "geld": 0
     },
     "muro2011": {
-        "name": "Muro2011",
-        "tier": "lt4",
+        "name": "muro2011",
+        "tier": "LT4",
         "pokale": 0,
         "geld": 0
     },
@@ -127,13 +121,13 @@
     },
     "tigerlennerd": {
         "name": "TigerLennerd",
-        "tier": "lt5",
+        "tier": "LT5",
         "pokale": 0,
         "geld": 0
     },
     "cijp": {
         "name": "cijp",
-        "tier": "lt3",
+        "tier": "LT3",
         "pokale": 0,
         "geld": 0
     }
