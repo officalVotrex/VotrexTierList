@@ -130,5 +130,11 @@
         "tier": "LT3",
         "pokale": 0,
         "geld": 0
+    },
+    "chaosfinntt": {
+        "name": "ChaosFinnTT",
+        "tier": "LT4",
+        "pokale": 0,
+        "geld": 0
     }
 }
