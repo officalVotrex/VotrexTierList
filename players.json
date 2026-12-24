@@ -136,5 +136,11 @@
         "tier": "LT4",
         "pokale": 0,
         "geld": 0
+    },
+    "dupewar": {
+        "name": "Dupewar",
+        "tier": "HT4",
+        "pokale": 0,
+        "geld": 0
     }
 }
